@@ -118,6 +118,16 @@ export default {
       ]
     },
     {
+  "date": "Dec 2026",
+  "title": "IPO Performance Analysis on the Dhaka Stock Exchange (Python)",
+  "place": "",
+  "link": "https://github.com/kayes-2003/IPO_performance_analysis",
+  "points": [
+    "Cleaned 1.5 million rows of DSE daily price data, repairing a day/month date corruption (2006–2022), duplicates and ticker renames, to build a clean sample of 161 IPOs (2009–2024); measured listing-day and 30–250 day returns against a market index built from the same data, and wrote up the methods, results and limitations in a PDF report.",
+    "Found that open-trading IPOs (2009–19) trailed the market by a median 17% over 180 days, while fixed-price listings since 2020 gained a median 126% within 90 days; the first-day pop and market conditions at listing did not predict later returns (robust regression, n=75)."
+  ]
+},
+    {
       "date": "Aug 2026",
       "title": "Bayesian Hierarchical Models for Non-Communicable Disease Prediction in Women",
       "place": "",
