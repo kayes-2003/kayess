@@ -108,7 +108,7 @@ export default {
   ],
   "projects": [
     {
-      "date": "Dec 2026",
+      "date": "2026",
       "title": "IPO Valuation and Post-Listing Performance Analysis (Python, Excel)",
       "place": "",
       "link": "https://github.com/kayes-2003/ipo-valuation-analysis",
@@ -118,7 +118,7 @@ export default {
       ]
     },
     {
-  "date": "Dec 2026",
+  "date": "2026",
   "title": "IPO Performance Analysis on the Dhaka Stock Exchange (Python)",
   "place": "",
   "link": "https://github.com/kayes-2003/IPO_performance_analysis",
