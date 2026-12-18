@@ -1,9 +1,11 @@
 export default {
   "name": "Syed Kayes Mahmud",
-  "intro": "Statistics and Data Science at Jahangirnagar University. I lead and organize teams, keep work on schedule, report to senior leaders and guide juniors.",
+  "intro": "Statistics and Data Science graduate from Jahangirnagar University. I lead and organize teams, keep work on schedule, report to senior leaders and guide juniors.",
   "strengths": [
     "Leading teams",
     "Planning and delegating",
+    "Excel and data analysis ",
+    "IPO and valuation analysis ",
     "Clear communication",
     "Training and mentoring",
     "Record keeping and reports",
@@ -123,7 +125,7 @@ export default {
   "place": "",
   "link": "https://github.com/kayes-2003/IPO_performance_analysis",
   "points": [
-    "Cleaned 1.5 million rows of DSE daily price data, repairing a day/month date corruption (2006–2022), duplicates and ticker renames, to build a clean sample of 161 IPOs (2009–2024); measured listing-day and 30–250 day returns against a market index built from the same data, and wrote up the methods, results and limitations in a PDF report.",
+    "Cleaned DSE daily price data, repairing a day/month date corruption (2006–2022), duplicates and ticker renames, to build a clean sample of 161 IPOs (2009–2024); measured listing-day and 30–250 day returns against a market index built from the same data, and wrote up the methods, results and limitations in a PDF report.",
     "Found that open-trading IPOs (2009–19) trailed the market by a median 17% over 180 days, while fixed-price listings since 2020 gained a median 126% within 90 days; the first-day pop and market conditions at listing did not predict later returns (robust regression, n=75)."
   ]
 },
